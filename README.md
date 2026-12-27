@@ -5,6 +5,8 @@
 <p align="center">
   <strong>Deploy, route, secure, and observe any <a href="https://github.com/a2aproject/a2a-spec">A2A</a>-speaking agent
   with a single command</strong> — no gateway, no sidecar, no glue code.
+
+> **Keep agents behind one control plane:** Route A2A traffic, enforce access policies, and trace interactions without exposing agents directly.
 </p>
 
 <p align="center">
